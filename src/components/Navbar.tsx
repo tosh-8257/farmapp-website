@@ -1,6 +1,6 @@
 import { FarmLogoMark } from "./BrandMark";
 import { useState } from "react";
-import { ArrowUpRight, Menu, ShieldCheck, X } from "lucide-react";
+import { Download, Menu, ShieldCheck, X } from "lucide-react";
 
 const navLinks = [
   { label: "Ecosystem", href: "#ecosystem" },
@@ -15,9 +15,10 @@ export function Navbar() {
   return (
     <header className="fixed inset-x-0 top-0 z-50 px-4 pt-4 sm:px-6">
       <div className="mx-auto max-w-7xl">
-        <nav className="glass-card flex items-center justify-between rounded-2xl px-4 py-3 sm:px-6">
+        <nav className="glass-nav holo-rim flex items-center justify-between rounded-full py-2.5 pl-3 pr-2.5 sm:pl-4 sm:pr-3">
+          <span className="holo-edge" aria-hidden="true" />
           <a href="#" className="group flex items-center gap-3">
-            <div className="relative flex h-10 w-10 items-center justify-center overflow-hidden rounded-xl border border-emerald-400/25 bg-black shadow-lg shadow-emerald-950/50">
+            <div className="relative flex h-10 w-10 items-center justify-center overflow-hidden rounded-full border border-emerald-400/25 bg-black shadow-lg shadow-emerald-950/50">
               <FarmLogoMark className="h-8 w-8 transition-transform duration-300 group-hover:scale-110" />
             </div>
             <div className="flex flex-col">
@@ -25,7 +26,7 @@ export function Navbar() {
                 <span className="font-display text-lg font-bold tracking-tight text-white">
                   FARM
                 </span>
-                <span className="hidden rounded-full border border-emerald-400/25 bg-emerald-500/10 px-2 py-0.5 font-mono text-[10px] font-medium uppercase tracking-wider text-emerald-300 sm:inline-flex items-center gap-1">
+                <span className="glass-pill hidden rounded-full px-2 py-0.5 font-mono text-[10px] font-medium uppercase tracking-wider text-emerald-300 sm:inline-flex items-center gap-1">
                   <ShieldCheck className="h-3 w-3" />
                   Non-Custodial
                 </span>
@@ -36,12 +37,12 @@ export function Navbar() {
             </div>
           </a>
 
-          <div className="hidden items-center gap-7 lg:flex">
+          <div className="hidden items-center gap-1 rounded-full border border-white/10 bg-white/[0.04] p-1 shadow-[inset_0_1px_0_rgba(255,255,255,0.12)] lg:flex">
             {navLinks.map((link) => (
               <a
                 key={link.href}
                 href={link.href}
-                className="text-sm font-medium text-slate-300 transition-colors hover:text-emerald-300"
+                className="rounded-full px-4 py-1.5 text-sm font-medium text-slate-200 transition-colors hover:bg-white/[0.08] hover:text-white"
               >
                 {link.label}
               </a>
@@ -53,18 +54,10 @@ export function Navbar() {
               href="https://play.google.com/store/apps/details?id=farmapp.africa"
               target="_blank"
               rel="noreferrer"
-              className="rounded-xl border border-white/10 bg-white/[0.03] px-4 py-2 text-sm font-medium text-slate-200 transition hover:border-emerald-400/30 hover:bg-white/[0.07]"
+              className="btn-primary inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-bold text-[#03120B]"
             >
-              Google Play
-            </a>
-            <a
-              href="https://farmpay.africa"
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-xl bg-gradient-to-r from-emerald-500 to-emerald-400 px-4 py-2 text-sm font-semibold text-[#03120B] shadow-lg shadow-emerald-500/25 transition hover:brightness-110"
-            >
-              Launch Web App
-              <ArrowUpRight className="h-4 w-4" />
+              <Download className="h-4 w-4" />
+              Get the FARM App
             </a>
           </div>
 
@@ -72,14 +65,14 @@ export function Navbar() {
             type="button"
             onClick={() => setOpen((v) => !v)}
             aria-label="Toggle navigation menu"
-            className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-white/[0.04] text-slate-200 lg:hidden"
+            className="btn-glass inline-flex h-10 w-10 items-center justify-center rounded-full text-slate-100 lg:hidden"
           >
             {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
         </nav>
 
         {open && (
-          <div className="glass-card mt-2 rounded-2xl p-4 lg:hidden">
+          <div className="glass-nav mt-2 rounded-[28px] p-4 lg:hidden">
             <div className="flex flex-col gap-1">
               {navLinks.map((link) => (
                 <a
@@ -92,24 +85,19 @@ export function Navbar() {
                 </a>
               ))}
             </div>
-            <div className="mt-4 grid grid-cols-2 gap-2.5 border-t border-white/10 pt-4">
+            <div className="mt-4 border-t border-white/10 pt-4">
               <a
                 href="https://play.google.com/store/apps/details?id=farmapp.africa"
                 target="_blank"
                 rel="noreferrer"
-                className="flex items-center justify-center rounded-xl border border-white/10 bg-white/[0.04] px-3 py-2.5 text-sm font-medium text-slate-200"
+                className="btn-primary flex items-center justify-center gap-2 rounded-full px-4 py-3 text-sm font-bold text-[#03120B]"
               >
-                Google Play
+                <Download className="h-4 w-4" />
+                Get the FARM App on Google Play
               </a>
-              <a
-                href="https://farmpay.africa"
-                target="_blank"
-                rel="noreferrer"
-                className="flex items-center justify-center gap-1 rounded-xl bg-gradient-to-r from-emerald-500 to-emerald-400 px-3 py-2.5 text-sm font-semibold text-[#03120B]"
-              >
-                Launch App
-                <ArrowUpRight className="h-4 w-4" />
-              </a>
+              <p className="mt-3 text-center text-[11px] text-slate-300">
+                For security, FARM is accessed only through the official mobile app.
+              </p>
             </div>
           </div>
         )}

@@ -2,7 +2,12 @@ import { ShieldCheck } from "lucide-react";
 
 export function QuantumShieldVisual() {
   return (
-    <div className="glass-card relative overflow-hidden rounded-[32px] p-6 sm:p-8">
+    <div className="glass-card holo-rim hud-corners relative overflow-hidden rounded-[32px] p-6 sm:p-8">
+      <span className="holo-edge" aria-hidden="true" />
+      <span className="hud-corner tl" aria-hidden="true" />
+      <span className="hud-corner tr" aria-hidden="true" />
+      <span className="hud-corner bl" aria-hidden="true" />
+      <span className="hud-corner br" aria-hidden="true" />
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -top-20 left-1/2 h-56 w-80 -translate-x-1/2 rounded-full bg-emerald-500/15 blur-3xl"
@@ -104,30 +109,30 @@ export function QuantumShieldVisual() {
             classical elliptic-curve or RSA cryptography, FARM builds on Algorand&apos;s
             quantum-resistant State Proofs powered by NIST-selected{" "}
             <strong className="text-white">Falcon-1024</strong> lattice signatures — paired
-            with 100% user-held private keys.
+            with simple FARM account creation and 100% non-custodial ownership.
           </p>
 
           <div className="mt-6 grid gap-3 sm:grid-cols-3">
-            <div className="rounded-2xl border border-white/10 bg-black/40 p-4">
-              <p className="font-mono text-[10px] uppercase text-slate-400">Signature Scheme</p>
+            <div className="glass-tile rounded-2xl p-4">
+              <p className="font-mono text-[10px] uppercase text-slate-300">Signature Scheme</p>
               <p className="mt-1 font-display text-base font-bold text-emerald-300">
                 Falcon-1024
               </p>
-              <p className="mt-1 text-[11px] text-slate-400">Lattice-based PQ security</p>
+              <p className="mt-1 text-[11px] text-slate-300">Lattice-based PQ security</p>
             </div>
-            <div className="rounded-2xl border border-white/10 bg-black/40 p-4">
-              <p className="font-mono text-[10px] uppercase text-slate-400">Custody Exposure</p>
+            <div className="glass-tile rounded-2xl p-4">
+              <p className="font-mono text-[10px] uppercase text-slate-300">Custody Exposure</p>
               <p className="mt-1 font-display text-base font-bold text-amber-300">
                 0% Pooled
               </p>
-              <p className="mt-1 text-[11px] text-slate-400">Zero bank deposits taken</p>
+              <p className="mt-1 text-[11px] text-slate-300">Zero bank deposits taken</p>
             </div>
-            <div className="rounded-2xl border border-white/10 bg-black/40 p-4">
-              <p className="font-mono text-[10px] uppercase text-slate-400">Freeze Capability</p>
+            <div className="glass-tile rounded-2xl p-4">
+              <p className="font-mono text-[10px] uppercase text-slate-300">Freeze Capability</p>
               <p className="mt-1 font-display text-base font-bold text-white">
                 Impossible
               </p>
-              <p className="mt-1 text-[11px] text-slate-400">Only user keys move funds</p>
+              <p className="mt-1 text-[11px] text-slate-300">No one can move your money</p>
             </div>
           </div>
         </div>

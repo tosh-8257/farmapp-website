@@ -61,21 +61,21 @@ const tabs: EcosystemTab[] = [
     id: "payments",
     label: "Lipa na FARM",
     eyebrow: "Instant Non-Custodial Payments",
-    title: "QR Merchant Checkout & Borderless Rails — Without Giving Up Custody",
+    title: "QR Merchant Checkout & Borderless Rails — Without Giving Up Control",
     description:
-      "Accept and send value seamlessly with Lipa na FARM QR checkout, peer-to-peer transfers, and multi-currency rails connected to mobile money, bank rails, and crypto — all anchored to self-custodial Algorand wallets.",
+      "Accept and send value seamlessly with Lipa na FARM QR checkout, peer-to-peer transfers, and multi-currency rails connected to mobile money, bank rails, and crypto — all from your non-custodial FARM account on Algorand.",
     icon: QrCode,
-    badge: "100% Self-Custodial",
+    badge: "100% Non-Custodial",
     highlights: [
-      "Lipa na FARM instant QR and merchant payment links via farmpay.africa",
+      "Lipa na FARM instant QR checkout and shareable merchant payment links",
       "Peer-to-peer transfers and multi-currency settlement with sub-second finality",
       "On-chain withdrawals and transparent real-time wallet activity",
-      "Biometric long-lived sessions while private keys stay strictly under user control",
+      "Biometric long-lived sessions inside the official FARM mobile app",
     ],
     metrics: [
       { label: "Custody Model", value: "100% User-Held" },
       { label: "Settlement Layer", value: "Algorand" },
-      { label: "Checkout", value: "QR · Web · Mobile" },
+      { label: "Checkout", value: "QR · Links · App" },
     ],
   },
   {
@@ -213,8 +213,8 @@ const bentoHighlights = [
   },
   {
     icon: Globe,
-    title: "Web & Android Everywhere",
-    desc: "Start instantly at farmpay.africa on any browser or install the native Android app from Google Play.",
+    title: "App-Only by Design",
+    desc: "For security purposes, FARM is accessed exclusively through the official FARM mobile app on Google Play — device-bound and biometrically protected.",
     accent: "amber",
   },
 ];
@@ -229,14 +229,14 @@ export function EcosystemSection() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Section header */}
         <div className="max-w-3xl">
-          <div className="inline-flex items-center gap-2 rounded-full border border-emerald-400/25 bg-emerald-500/10 px-3 py-1 font-mono text-[11px] uppercase tracking-wider text-emerald-300">
+          <div className="glass-pill inline-flex items-center gap-2 rounded-full px-3 py-1 font-mono text-[11px] uppercase tracking-wider text-emerald-300">
             <Layers className="h-3.5 w-3.5" />
             The FARM Ecosystem
           </div>
           <h2 className="mt-4 font-display text-3xl font-bold tracking-tight text-white sm:text-5xl">
             16 Core Modules.{" "}
             <span className="bg-gradient-to-r from-emerald-300 to-amber-300 bg-clip-text text-transparent">
-              One Self-Custodial Super-App.
+              One Non-Custodial Super-App.
             </span>
           </h2>
           <p className="mt-4 text-base leading-relaxed text-slate-300 sm:text-lg">
@@ -263,10 +263,10 @@ export function EcosystemSection() {
                 role="tab"
                 aria-selected={isSelected}
                 onClick={() => setActiveId(tab.id)}
-                className={`inline-flex items-center gap-2 rounded-2xl px-4 py-2.5 text-sm font-semibold transition-all cursor-pointer ${
+                className={`inline-flex items-center gap-2 rounded-full px-4 py-2.5 text-sm font-semibold transition-all cursor-pointer ${
                   isSelected
-                    ? "bg-gradient-to-r from-emerald-500 to-emerald-400 text-[#03120B] shadow-lg shadow-emerald-500/25"
-                    : "border border-white/10 bg-white/[0.03] text-slate-300 hover:border-emerald-400/30 hover:bg-white/[0.06] hover:text-white"
+                    ? "btn-primary text-[#03120B]"
+                    : "glass-pill text-slate-200 hover:border-white/40 hover:text-white"
                 }`}
               >
                 <Icon className="h-4 w-4" />
@@ -277,10 +277,11 @@ export function EcosystemSection() {
         </div>
 
         {/* Active interactive showcase card */}
-        <div className="glass-card mt-6 overflow-hidden rounded-[32px] p-6 sm:p-10">
+        <div className="glass-card holo-rim relative mt-6 overflow-hidden rounded-[32px] p-6 sm:p-10">
+          <span className="holo-edge" aria-hidden="true" />
           <div className="grid items-center gap-10 lg:grid-cols-12">
             <div className="lg:col-span-7">
-              <div className="inline-flex items-center gap-2 rounded-full border border-amber-400/25 bg-amber-500/10 px-3 py-1 font-mono text-[11px] text-amber-300">
+              <div className="glass-pill inline-flex items-center gap-2 rounded-full px-3 py-1 font-mono text-[11px] text-amber-300">
                 <Sparkles className="h-3.5 w-3.5" />
                 {active.eyebrow}
               </div>
@@ -303,7 +304,7 @@ export function EcosystemSection() {
 
             {/* Right visual telemetry / module panel */}
             <div className="lg:col-span-5">
-              <div className="relative overflow-hidden rounded-3xl border border-emerald-400/20 bg-gradient-to-br from-[#0A1E17] via-[#06120E] to-[#040807] p-6">
+              <div className="glass-tile relative overflow-hidden rounded-[28px] p-6">
                 <div className="flex items-center justify-between">
                   <div className="flex h-12 w-12 items-center justify-center rounded-2xl border border-emerald-400/30 bg-emerald-500/15 text-emerald-300">
                     <ActiveIcon className="h-6 w-6" />
@@ -317,7 +318,7 @@ export function EcosystemSection() {
                   {active.metrics.map((m) => (
                     <div
                       key={m.label}
-                      className="flex items-center justify-between rounded-2xl border border-white/10 bg-black/40 px-4 py-3"
+                      className="glass-tile-dark flex items-center justify-between rounded-2xl px-4 py-3"
                     >
                       <span className="text-xs font-medium text-slate-400">{m.label}</span>
                       <span className="font-mono text-sm font-semibold text-white">
@@ -327,14 +328,14 @@ export function EcosystemSection() {
                   ))}
                 </div>
 
-                <div className="mt-5 rounded-2xl border border-emerald-400/15 bg-emerald-500/[0.06] p-4">
+                <div className="glass-tile mt-5 rounded-2xl p-4">
                   <div className="flex items-center gap-2 text-xs font-semibold text-emerald-300">
                     <ShieldCheck className="h-4 w-4" />
                     Verified Architectural Guarantee
                   </div>
                   <p className="mt-1.5 text-xs leading-relaxed text-slate-300">
                     Every module integrates with FARM&apos;s non-custodial architecture —
-                    software automation without ever surrendering control of your keys.
+                    software automation where every user holds their own money directly.
                   </p>
                 </div>
               </div>
@@ -358,7 +359,7 @@ export function EcosystemSection() {
                 {[...marqueeRow1, ...marqueeRow1].map((app, i) => (
                   <span
                     key={`r1-${app}-${i}`}
-                    className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/[0.03] px-3.5 py-2 text-xs font-medium text-slate-200"
+                    className="glass-pill inline-flex items-center gap-2 rounded-full px-3.5 py-2 text-xs font-medium text-slate-100"
                   >
                     <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
                     {app}
@@ -372,7 +373,7 @@ export function EcosystemSection() {
                 {[...marqueeRow2, ...marqueeRow2].map((app, i) => (
                   <span
                     key={`r2-${app}-${i}`}
-                    className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/[0.03] px-3.5 py-2 text-xs font-medium text-slate-300"
+                    className="glass-pill inline-flex items-center gap-2 rounded-full px-3.5 py-2 text-xs font-medium text-slate-200"
                   >
                     <span className="h-1.5 w-1.5 rounded-full bg-amber-400" />
                     {app}
@@ -413,15 +414,15 @@ export function EcosystemSection() {
 
         {/* Subtle icon strip for ecosystem completeness */}
         <div className="mt-6 flex flex-wrap items-center justify-center gap-3 text-xs text-slate-400">
-          <span className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.02] px-3 py-1.5">
+          <span className="glass-pill inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-slate-200">
             <Briefcase className="h-3.5 w-3.5 text-emerald-400" />
             Merchant Portal
           </span>
-          <span className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.02] px-3 py-1.5">
+          <span className="glass-pill inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-slate-200">
             <Repeat className="h-3.5 w-3.5 text-amber-400" />
             FAM &amp; FARM Coin
           </span>
-          <span className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.02] px-3 py-1.5">
+          <span className="glass-pill inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-slate-200">
             <MessageSquare className="h-3.5 w-3.5 text-emerald-400" />
             Community Group Chat
           </span>

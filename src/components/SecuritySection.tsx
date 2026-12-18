@@ -5,7 +5,7 @@ import {
   ArrowRight,
   CheckCircle2,
   Cpu,
-  KeyRound,
+  Fingerprint,
   Lock,
   ServerOff,
   ShieldAlert,
@@ -21,7 +21,7 @@ const bankRisks = [
 ];
 
 const farmGuarantees = [
-  "100% Non-Custodial: you hold your own private keys and funds directly",
+  "100% Non-Custodial: simply create an account and hold your own money directly",
   "FARM is NOT a bank and NEVER accepts, holds, or pools deposits from anyone",
   "No one — including FARM — can freeze, move, reverse, or touch your money",
   "Post-Quantum Resistant: Falcon-1024 lattice signatures & Algorand State Proofs",
@@ -41,14 +41,14 @@ export function SecuritySection() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
           <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 rounded-full border border-amber-400/25 bg-amber-500/10 px-3 py-1 font-mono text-[11px] uppercase tracking-wider text-amber-300">
+            <div className="glass-pill inline-flex items-center gap-2 rounded-full px-3 py-1 font-mono text-[11px] uppercase tracking-wider text-amber-300">
               <ShieldCheck className="h-3.5 w-3.5" />
-              Post-Quantum Cryptography &amp; Self-Custody
+              Post-Quantum Cryptography &amp; Non-Custodial Ownership
             </div>
             <h2 className="mt-4 font-display text-3xl font-bold tracking-tight text-white sm:text-5xl">
               Not a Bank.{" "}
               <span className="bg-gradient-to-r from-emerald-300 via-emerald-400 to-amber-300 bg-clip-text text-transparent">
-                Unstoppable Self-Custody.
+                Unstoppable Non-Custodial Ownership.
               </span>
             </h2>
             <p className="mt-4 text-base leading-relaxed text-slate-300 sm:text-lg">
@@ -58,11 +58,11 @@ export function SecuritySection() {
             </p>
           </div>
 
-          <div className="inline-flex self-start rounded-2xl border border-white/10 bg-white/[0.03] p-1">
+          <div className="glass-pill inline-flex self-start rounded-full p-1">
             <button
               type="button"
               onClick={() => setView("compare")}
-              className={`rounded-xl px-4 py-2 text-xs font-semibold transition cursor-pointer ${
+              className={`rounded-full px-4 py-2 text-xs font-semibold transition cursor-pointer ${
                 view === "compare"
                   ? "bg-emerald-500 text-[#03120B]"
                   : "text-slate-300 hover:text-white"
@@ -73,7 +73,7 @@ export function SecuritySection() {
             <button
               type="button"
               onClick={() => setView("architecture")}
-              className={`rounded-xl px-4 py-2 text-xs font-semibold transition cursor-pointer ${
+              className={`rounded-full px-4 py-2 text-xs font-semibold transition cursor-pointer ${
                 view === "architecture"
                   ? "bg-emerald-500 text-[#03120B]"
                   : "text-slate-300 hover:text-white"
@@ -87,7 +87,7 @@ export function SecuritySection() {
         {view === "compare" ? (
           <div className="mt-10 grid gap-6 lg:grid-cols-2">
             {/* Custodial Bank column */}
-            <div className="rounded-[28px] border border-red-500/20 bg-gradient-to-b from-red-950/25 via-[#0E0A0A] to-[#080808] p-7 sm:p-8">
+            <div className="glass-danger rounded-[28px] p-7 sm:p-8">
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-3">
                   <div className="flex h-11 w-11 items-center justify-center rounded-2xl border border-red-400/25 bg-red-500/10 text-red-300">
@@ -131,7 +131,7 @@ export function SecuritySection() {
                       FARM Non-Custodial
                     </h3>
                     <p className="text-xs text-emerald-300">
-                      You hold your keys. Nobody can touch your funds.
+                      You hold your money. Nobody can touch it.
                     </p>
                   </div>
                 </div>
@@ -154,23 +154,23 @@ export function SecuritySection() {
           /* Interactive Post-Quantum Cryptographic Flow */
           <div className="glass-card mt-10 rounded-[32px] p-6 sm:p-10">
             <div className="grid items-center gap-6 lg:grid-cols-3">
-              <div className="rounded-2xl border border-emerald-400/25 bg-black/40 p-6">
+              <div className="glass-tile rounded-3xl p-6">
                 <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-300">
-                  <KeyRound className="h-5 w-5" />
+                  <Fingerprint className="h-5 w-5" />
                 </div>
                 <p className="mt-4 font-mono text-[11px] uppercase tracking-wider text-emerald-300">
-                  Step 01 · Local Custody
+                  Step 01 · Simple Account
                 </p>
                 <h3 className="mt-1 font-display text-lg font-bold text-white">
-                  Your Device Holds the Keys
+                  Your Account, Your Money
                 </h3>
                 <p className="mt-2 text-sm text-slate-300">
-                  Private keys are generated and controlled solely by you. Transactions are
-                  authorized directly by your signature — never by a bank teller or custodian.
+                  You simply create your FARM account — no seed phrases to write down or
+                  manage — and your money stays yours alone, never held by a bank or custodian.
                 </p>
               </div>
 
-              <div className="rounded-2xl border border-amber-400/25 bg-black/40 p-6">
+              <div className="glass-tile rounded-3xl p-6">
                 <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-amber-500/15 text-amber-300">
                   <Cpu className="h-5 w-5" />
                 </div>
@@ -186,7 +186,7 @@ export function SecuritySection() {
                 </p>
               </div>
 
-              <div className="rounded-2xl border border-white/15 bg-black/40 p-6">
+              <div className="glass-tile rounded-3xl p-6">
                 <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-white/10 text-emerald-300">
                   <ServerOff className="h-5 w-5" />
                 </div>
@@ -203,7 +203,7 @@ export function SecuritySection() {
               </div>
             </div>
 
-            <div className="mt-6 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-emerald-400/20 bg-emerald-500/[0.06] px-5 py-4">
+            <div className="glass-tile mt-6 flex flex-wrap items-center justify-between gap-4 rounded-3xl px-5 py-4">
               <div className="flex items-center gap-3 text-sm text-emerald-100">
                 <Lock className="h-4 w-4 shrink-0 text-emerald-300" />
                 <span>
@@ -231,14 +231,14 @@ export function SecuritySection() {
                 FARM Does Not Accept Deposits From Anyone
               </p>
               <p className="mt-1 text-sm text-slate-300">
-                We are not a bank. You are always the sole holder of your money, keys, and
+                We are not a bank. You are always the sole holder of your money and
                 assets — secured by post-quantum resistant infrastructure.
               </p>
             </div>
           </div>
           <a
             href="#disclosure"
-            className="shrink-0 rounded-xl border border-amber-400/35 bg-amber-400/10 px-4 py-2 text-xs font-semibold text-amber-200 transition hover:bg-amber-400/20"
+            className="btn-glass shrink-0 rounded-full px-5 py-2.5 text-xs font-semibold text-amber-200"
           >
             Read Full Disclosure
           </a>

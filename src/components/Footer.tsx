@@ -2,7 +2,7 @@ import { FarmLogoMark } from "./BrandMark";
 import {
   ArrowUpRight,
   Cpu,
-  KeyRound,
+  Fingerprint,
   Mail,
   MapPin,
   MessageCircle,
@@ -12,13 +12,14 @@ import {
 
 export function Footer() {
   return (
-    <footer className="relative border-t border-white/10 bg-[#030605] pt-16 pb-12">
+    <footer className="relative border-t border-white/10 pt-16 pb-12">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* MANDATORY PROMINENT NON-CUSTODIAL & NOT-A-BANK DISCLOSURE */}
         <div
           id="disclosure"
-          className="glass-gold relative overflow-hidden rounded-[28px] p-6 sm:p-8"
+          className="glass-gold holo-rim relative overflow-hidden rounded-[28px] p-6 sm:p-8"
         >
+          <span className="holo-edge" aria-hidden="true" />
           <div className="flex flex-col gap-6 lg:flex-row lg:items-start lg:justify-between">
             <div className="max-w-4xl">
               <div className="inline-flex items-center gap-2 rounded-full border border-amber-400/35 bg-amber-500/15 px-3 py-1 font-mono text-[11px] font-semibold uppercase tracking-wider text-amber-200">
@@ -31,7 +32,7 @@ export function Footer() {
               </h3>
 
               <div className="mt-4 grid gap-4 text-sm leading-relaxed text-slate-200 md:grid-cols-3">
-                <div className="rounded-2xl border border-white/10 bg-black/35 p-4">
+                <div className="glass-tile rounded-2xl p-4">
                   <div className="flex items-center gap-2 font-semibold text-amber-300">
                     <ShieldAlert className="h-4 w-4 shrink-0" />
                     Not a Bank · Zero Deposits
@@ -44,18 +45,19 @@ export function Footer() {
                   </p>
                 </div>
 
-                <div className="rounded-2xl border border-white/10 bg-black/35 p-4">
+                <div className="glass-tile rounded-2xl p-4">
                   <div className="flex items-center gap-2 font-semibold text-emerald-300">
-                    <KeyRound className="h-4 w-4 shrink-0" />
+                    <Fingerprint className="h-4 w-4 shrink-0" />
                     100% Non-Custodial Control
                   </div>
                   <p className="mt-2 text-xs leading-relaxed text-slate-300">
-                    Every user independently holds and controls their own private keys and
-                    money directly. <strong className="text-white">No one — including FARM — can access, freeze, reverse, or do anything with your money.</strong>
+                    Users simply create an account on FARM — no seed phrases to write down
+                    or manage — while remaining 100% non-custodial, so every user holds their
+                    own money directly. <strong className="text-white">No one — including FARM — can access, freeze, reverse, or do anything with your money.</strong>
                   </p>
                 </div>
 
-                <div className="rounded-2xl border border-white/10 bg-black/35 p-4">
+                <div className="glass-tile rounded-2xl p-4">
                   <div className="flex items-center gap-2 font-semibold text-emerald-300">
                     <Cpu className="h-4 w-4 shrink-0" />
                     Post-Quantum Resistant
@@ -86,7 +88,7 @@ export function Footer() {
               </div>
             </div>
             <p className="mt-4 text-sm leading-relaxed text-slate-400">
-              Self-custodial payments, merchant commerce, escrow, tokenization, and Mkulima
+              Non-custodial payments, merchant commerce, escrow, tokenization, and Mkulima
               AI — built in Africa on post-quantum resistant Algorand infrastructure.
             </p>
           </div>
@@ -128,20 +130,9 @@ export function Footer() {
           {/* Applications */}
           <div>
             <h4 className="font-display text-sm font-semibold uppercase tracking-wider text-white">
-              Launch FARM
+              Get the FARM App
             </h4>
             <ul className="mt-4 space-y-2.5 text-sm text-slate-400">
-              <li>
-                <a
-                  href="https://farmpay.africa"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="inline-flex items-center gap-1 transition hover:text-emerald-300"
-                >
-                  Web App (farmpay.africa)
-                  <ArrowUpRight className="h-3.5 w-3.5" />
-                </a>
-              </li>
               <li>
                 <a
                   href="https://play.google.com/store/apps/details?id=farmapp.africa"
@@ -149,7 +140,7 @@ export function Footer() {
                   rel="noreferrer"
                   className="inline-flex items-center gap-1 transition hover:text-emerald-300"
                 >
-                  Android on Google Play
+                  Official FARM App on Google Play
                   <ArrowUpRight className="h-3.5 w-3.5" />
                 </a>
               </li>

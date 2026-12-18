@@ -287,7 +287,7 @@ export function QuantumMeshCanvas() {
     <canvas
       ref={canvasRef}
       aria-hidden="true"
-      className="pointer-events-none absolute inset-0 h-full w-full opacity-95"
+      className="pointer-events-none absolute inset-0 h-full w-full opacity-95 [mask-image:linear-gradient(to_bottom,black_72%,transparent_100%)] [-webkit-mask-image:linear-gradient(to_bottom,black_72%,transparent_100%)]"
     />
   );
 }

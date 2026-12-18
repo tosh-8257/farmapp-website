@@ -1,8 +1,8 @@
 import { FarmCoinGlyph, FarmLogoMark } from "./BrandMark";
 import {
-  ArrowUpRight,
   Bot,
-  KeyRound,
+  Download,
+  Fingerprint,
   Lock,
   QrCode,
   ShieldCheck,
@@ -14,7 +14,7 @@ import {
 import { QuantumMeshCanvas } from "./QuantumMeshCanvas";
 
 const architecturalPillars = [
-  { value: "100%", label: "Non-Custodial", detail: "Users hold their own keys" },
+  { value: "100%", label: "Non-Custodial", detail: "Every user holds their own money" },
   { value: "Zero", label: "Deposits Taken", detail: "Software, never a bank" },
   { value: "Falcon-1024", label: "Post-Quantum", detail: "Algorand lattice security" },
   { value: "53 Apps", label: "Mkulima Connect", detail: "Built-in AI integrations" },
@@ -41,7 +41,7 @@ export function HeroSection() {
         <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-10">
           {/* Left editorial hero column */}
           <div className="lg:col-span-7">
-            <div className="inline-flex items-center gap-2.5 rounded-full border border-emerald-400/25 bg-emerald-500/10 px-3.5 py-1.5 backdrop-blur-md">
+            <div className="glass-pill inline-flex items-center gap-2.5 rounded-full px-3.5 py-1.5">
               <span className="relative flex h-2.5 w-2.5">
                 <span className="animate-pulse-ring absolute inline-flex h-full w-full rounded-full bg-emerald-400" />
                 <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-emerald-400" />
@@ -52,39 +52,39 @@ export function HeroSection() {
             </div>
 
             <h1 className="mt-6 font-display text-4xl font-bold tracking-tight text-white sm:text-6xl lg:text-[64px] lg:leading-[1.04]">
-              Your Money. Your Keys.{" "}
-              <span className="bg-gradient-to-r from-emerald-300 via-emerald-400 to-amber-300 bg-clip-text text-transparent">
+              Your Money. Always Yours.{" "}
+              <span className="text-holo">
                 Post-Quantum Ready.
               </span>
             </h1>
 
             <p className="mt-6 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
-              FARM is Africa&apos;s self-custodial fintech, commerce, and AI ecosystem. Move
+              FARM is Africa&apos;s non-custodial fintech, commerce, and AI ecosystem. Move
               value with <strong className="font-semibold text-white">Lipa na FARM</strong>,
               protect deals with smart escrow, tokenize real-world assets, and automate work
-              with <strong className="font-semibold text-white">Mkulima AI</strong> — while
-              holding 100% control of your own keys and money.
+              with <strong className="font-semibold text-white">Mkulima AI</strong>. Just
+              create your FARM account — no seed phrases to write down or manage — and stay
+              100% non-custodial, holding your money directly where no one, including FARM,
+              can access, freeze, or move it.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-3.5">
               <a
-                href="https://farmpay.africa"
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-2xl bg-gradient-to-r from-emerald-500 via-emerald-400 to-teal-300 px-6 py-3.5 text-sm font-bold text-[#03120B] shadow-xl shadow-emerald-500/25 transition hover:scale-[1.02] hover:brightness-110 sm:text-base"
-              >
-                Launch Web App
-                <ArrowUpRight className="h-4 w-4" />
-              </a>
-
-              <a
                 href="https://play.google.com/store/apps/details?id=farmapp.africa"
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-2xl border border-white/15 bg-white/[0.04] px-6 py-3.5 text-sm font-semibold text-white backdrop-blur-md transition hover:border-emerald-400/40 hover:bg-white/[0.08] sm:text-base"
+                className="btn-primary inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-sm font-bold text-[#03120B] sm:text-base"
+              >
+                <Download className="h-4 w-4" />
+                Download the FARM App
+              </a>
+
+              <a
+                href="#app-only"
+                className="btn-glass inline-flex items-center gap-2 rounded-full px-6 py-3.5 text-sm font-semibold text-white sm:text-base"
               >
                 <Smartphone className="h-4 w-4 text-emerald-300" />
-                Get on Google Play
+                App-Only Access
               </a>
 
               <a
@@ -96,10 +96,28 @@ export function HeroSection() {
               </a>
             </div>
 
-            <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-slate-400">
+            {/* App-only security note */}
+            <div
+              id="app-only"
+              className="glass-card mt-7 flex max-w-2xl items-start gap-3.5 rounded-3xl px-4 py-3.5 sm:px-5"
+            >
+              <div className="glass-tile flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl text-emerald-300">
+                <Fingerprint className="h-5 w-5" />
+              </div>
+              <p className="text-sm leading-relaxed text-slate-200">
+                <strong className="font-semibold text-white">
+                  For security purposes, FARM is accessed exclusively through the official
+                  FARM mobile app.
+                </strong>{" "}
+                Your account stays bound to your device and protected by biometric unlock,
+                with no browser login exposure.
+              </p>
+            </div>
+
+            <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-slate-300">
               <span className="inline-flex items-center gap-1.5">
-                <KeyRound className="h-3.5 w-3.5 text-emerald-400" />
-                Only you control your funds
+                <Fingerprint className="h-3.5 w-3.5 text-emerald-400" />
+                Simple account creation · no seed phrases
               </span>
               <span className="inline-flex items-center gap-1.5">
                 <Lock className="h-3.5 w-3.5 text-amber-400" />
@@ -116,20 +134,25 @@ export function HeroSection() {
           <div className="relative lg:col-span-5">
             <div className="relative mx-auto max-w-[440px]">
               {/* Top-right floating Lipa na FARM pill */}
-              <div className="animate-float-reverse glass-card absolute -top-11 -right-3 z-20 hidden items-center gap-2.5 rounded-2xl px-3.5 py-2.5 sm:flex">
+              <div className="animate-float-reverse glass-card absolute -top-11 -right-3 z-20 hidden items-center gap-2.5 rounded-3xl px-3.5 py-2.5 sm:flex">
                 <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-amber-400/15 text-amber-300">
                   <QrCode className="h-4 w-4" />
                 </div>
                 <div>
                   <p className="text-xs font-semibold text-white">Lipa na FARM</p>
                   <p className="font-mono text-[10px] text-emerald-300">
-                    Instant QR · Self-Custody
+                    Instant QR · Non-Custodial
                   </p>
                 </div>
               </div>
 
               {/* Main curved-glass FARM app mockup */}
-              <div className="glass-card relative overflow-hidden rounded-[32px] p-5 sm:p-6">
+              <div className="glass-card holo-rim hud-corners relative overflow-hidden rounded-[32px] p-5 sm:p-6">
+                <span className="holo-edge" aria-hidden="true" />
+                <span className="hud-corner tl" aria-hidden="true" />
+                <span className="hud-corner tr" aria-hidden="true" />
+                <span className="hud-corner bl" aria-hidden="true" />
+                <span className="hud-corner br" aria-hidden="true" />
                 {/* Ambient top rim light */}
                 <div
                   aria-hidden="true"
@@ -144,28 +167,28 @@ export function HeroSection() {
                     </div>
                     <div>
                       <p className="font-display text-sm font-bold text-white">FARM Wallet</p>
-                      <p className="font-mono text-[10px] text-slate-400">
-                        farmpay.africa
+                      <p className="font-mono text-[10px] text-slate-300">
+                        Official FARM Mobile App
                       </p>
                     </div>
                   </div>
-                  <div className="inline-flex items-center gap-1.5 rounded-full border border-emerald-400/30 bg-emerald-500/15 px-2.5 py-1 font-mono text-[10px] font-medium text-emerald-200">
+                  <div className="glass-pill inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 font-mono text-[10px] font-medium text-emerald-200">
                     <ShieldCheck className="h-3 w-3 text-emerald-300" />
                     FALCON-1024
                   </div>
                 </div>
 
-                {/* Self-custodial card */}
-                <div className="relative mt-5 overflow-hidden rounded-2xl border border-emerald-400/20 bg-gradient-to-br from-emerald-950/90 via-[#081A14] to-[#0B1210] p-5">
+                {/* Non-custodial card */}
+                <div className="glass-tile relative mt-5 overflow-hidden rounded-3xl p-5">
                   <div className="flex items-start justify-between">
                     <div>
                       <p className="font-mono text-[10px] uppercase tracking-widest text-emerald-300/80">
-                        Self-Custodial Vault
+                        Non-Custodial Account
                       </p>
                       <div className="mt-2 flex items-center gap-2.5">
                         <FarmCoinGlyph className="h-7 w-auto" />
                         <span className="font-display text-2xl font-bold tracking-tight text-white">
-                          Your Keys Only
+                          Only You
                         </span>
                       </div>
                     </div>
@@ -174,9 +197,9 @@ export function HeroSection() {
                     </span>
                   </div>
 
-                  <div className="mt-4 flex items-center justify-between rounded-xl border border-white/10 bg-black/35 px-3 py-2">
+                  <div className="glass-tile-dark mt-4 flex items-center justify-between rounded-2xl px-3 py-2">
                     <span className="font-mono text-[11px] text-slate-300">
-                      Custody: Local Device Signing
+                      Simple Sign-Up · No Seed Phrase
                     </span>
                     <span className="inline-flex items-center gap-1 font-mono text-[10px] text-emerald-300">
                       <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
@@ -194,7 +217,7 @@ export function HeroSection() {
                     ].map((action) => (
                       <div
                         key={action.label}
-                        className="flex flex-col items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.04] py-2.5 text-center"
+                        className="glass-tile flex flex-col items-center gap-1.5 rounded-2xl py-2.5 text-center"
                       >
                         <action.icon className="h-4 w-4 text-emerald-300" />
                         <span className="text-[10px] font-medium text-slate-200">
@@ -207,7 +230,7 @@ export function HeroSection() {
 
                 {/* Live ecosystem modules inside card */}
                 <div className="mt-4 space-y-2.5">
-                  <div className="flex items-center justify-between rounded-xl border border-white/10 bg-white/[0.03] px-3.5 py-2.5">
+                  <div className="glass-tile flex items-center justify-between rounded-2xl px-3.5 py-2.5">
                     <div className="flex items-center gap-2.5">
                       <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-emerald-500/15 text-emerald-300">
                         <Sparkles className="h-4 w-4" />
@@ -222,7 +245,7 @@ export function HeroSection() {
                     <span className="font-mono text-[10px] text-emerald-300">ACTIVE</span>
                   </div>
 
-                  <div className="flex items-center justify-between rounded-xl border border-white/10 bg-white/[0.03] px-3.5 py-2.5">
+                  <div className="glass-tile flex items-center justify-between rounded-2xl px-3.5 py-2.5">
                     <div className="flex items-center gap-2.5">
                       <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-amber-500/15 text-amber-300">
                         <ShieldCheck className="h-4 w-4" />
@@ -242,7 +265,7 @@ export function HeroSection() {
               </div>
 
               {/* Bottom-left floating Mkulima AI chip */}
-              <div className="animate-float-slow glass-card mt-3 flex items-center gap-3 rounded-2xl px-4 py-3 sm:absolute sm:-bottom-12 sm:-left-6 sm:mt-0 sm:max-w-[290px]">
+              <div className="animate-float-slow glass-card mt-3 flex items-center gap-3 rounded-3xl px-4 py-3 sm:absolute sm:-bottom-12 sm:-left-6 sm:mt-0 sm:max-w-[290px]">
                 <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-emerald-400 to-teal-500 text-[#03120B] shadow-lg shadow-emerald-500/30">
                   <Bot className="h-5 w-5" />
                 </div>
@@ -264,7 +287,7 @@ export function HeroSection() {
           {architecturalPillars.map((pillar) => (
             <div
               key={pillar.label}
-              className="glass-card rounded-2xl px-4 py-4 text-left"
+              className="glass-card glass-card-hover rounded-3xl px-4 py-4 text-left"
             >
               <p className="font-display text-lg font-bold text-white sm:text-xl">
                 {pillar.value}
@@ -272,7 +295,7 @@ export function HeroSection() {
               <p className="mt-0.5 text-xs font-semibold text-emerald-300">
                 {pillar.label}
               </p>
-              <p className="mt-1 text-[11px] text-slate-400">{pillar.detail}</p>
+              <p className="mt-1 text-[11px] text-slate-300">{pillar.detail}</p>
             </div>
           ))}
         </div>
