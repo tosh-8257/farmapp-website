@@ -38,11 +38,11 @@ interface EcosystemTab {
 const tabs: EcosystemTab[] = [
   {
     id: "mkulima",
-    label: "Mkulima AI",
-    eyebrow: "AI Workspace & 53 Built-In Integrations",
-    title: "Your Autonomous AI Teammate Built Right Inside FARM",
+    label: "Mkulima SI",
+    eyebrow: "SI Workspace & 53 Built-In Integrations",
+    title: "Your Autonomous SI Teammate Built Right Inside FARM",
     description:
-      "Mkulima brings 15 built-in and custom AI agents, @mentions, continuous chat, voice & video calls, an App Builder, scheduled automations, persistent virtual computers, and 53 built-in Connect Apps — plus Custom REST API and MCP Server connectors.",
+      "Mkulima brings 15 built-in and custom SI agents, @mentions, continuous chat, voice & video calls, an App Builder, scheduled automations, persistent virtual computers, and 53 built-in Connect Apps — plus Custom REST API and MCP Server connectors.",
     icon: Bot,
     badge: "53 Built-In Apps + MCP",
     highlights: [
@@ -53,7 +53,7 @@ const tabs: EcosystemTab[] = [
     ],
     metrics: [
       { label: "Built-In Apps", value: "53 + Open MCP" },
-      { label: "AI Agents", value: "15 + Custom" },
+      { label: "SI Agents", value: "15 + Custom" },
       { label: "Interaction", value: "Chat · Voice · Video" },
     ],
   },
@@ -240,7 +240,7 @@ export function EcosystemSection() {
             </span>
           </h2>
           <p className="mt-4 text-base leading-relaxed text-slate-300 sm:text-lg">
-            Every layer of modern African digital finance, commerce, logistics, and AI
+            Every layer of modern African digital finance, commerce, logistics, and SI
             automation — unified in one curved-glass interface without ever taking custody of
             your funds.
           </p>

@@ -21,7 +21,7 @@ const steps = [
   },
   {
     num: "03",
-    title: "Activate Commerce & Mkulima AI",
+    title: "Activate Commerce & Mkulima SI",
     desc: "Turn on Lipa na FARM QR payments, sync Shopify or WooCommerce, configure smart escrow, and connect Mkulima to up to 53 built-in apps.",
   },
   {
@@ -94,7 +94,7 @@ export function HowItWorksSection() {
                 Download the official FARM mobile app on Google Play and create your account
                 in minutes. For security purposes, FARM is accessed exclusively through the
                 official FARM mobile app. 100% non-custodial, post-quantum ready, and powered
-                by Mkulima AI.
+                by Mkulima SI.
               </p>
 
               <div className="mt-7 flex flex-wrap items-center gap-3.5">
@@ -138,7 +138,7 @@ export function HowItWorksSection() {
                 <div className="flex items-center gap-3">
                   <Sparkles className="h-5 w-5 text-emerald-400 shrink-0" />
                   <p className="text-xs font-medium text-slate-200">
-                    Mkulima AI with 53 built-in app connections included
+                    Mkulima SI with 53 built-in app connections included
                   </p>
                 </div>
               </div>

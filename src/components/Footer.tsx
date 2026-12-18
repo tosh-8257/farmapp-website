@@ -89,7 +89,7 @@ export function Footer() {
             </div>
             <p className="mt-4 text-sm leading-relaxed text-slate-400">
               Non-custodial payments, merchant commerce, escrow, tokenization, and Mkulima
-              AI — built in Africa on post-quantum resistant Algorand infrastructure.
+              SI — built in Africa on post-quantum resistant Algorand infrastructure.
             </p>
           </div>
 
@@ -101,7 +101,7 @@ export function Footer() {
             <ul className="mt-4 space-y-2.5 text-sm text-slate-400">
               <li>
                 <a href="#mkulima" className="transition hover:text-emerald-300">
-                  Mkulima AI (53 Apps)
+                  Mkulima SI (53 Apps)
                 </a>
               </li>
               <li>

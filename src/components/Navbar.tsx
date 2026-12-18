@@ -4,7 +4,7 @@ import { Download, Menu, ShieldCheck, X } from "lucide-react";
 
 const navLinks = [
   { label: "Ecosystem", href: "#ecosystem" },
-  { label: "Mkulima AI", href: "#mkulima" },
+  { label: "Mkulima SI", href: "#mkulima" },
   { label: "Post-Quantum Security", href: "#security" },
   { label: "How It Works", href: "#how-it-works" },
 ];

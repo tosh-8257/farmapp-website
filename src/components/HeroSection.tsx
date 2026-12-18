@@ -17,7 +17,7 @@ const architecturalPillars = [
   { value: "100%", label: "Non-Custodial", detail: "Every user holds their own money" },
   { value: "Zero", label: "Deposits Taken", detail: "Software, never a bank" },
   { value: "Falcon-1024", label: "Post-Quantum", detail: "Algorand lattice security" },
-  { value: "53 Apps", label: "Mkulima Connect", detail: "Built-in AI integrations" },
+  { value: "53 Apps", label: "Mkulima Connect", detail: "Built-in SI integrations" },
   { value: "16 Modules", label: "Live Ecosystem", detail: "Payments to tokenization" },
 ];
 
@@ -59,10 +59,10 @@ export function HeroSection() {
             </h1>
 
             <p className="mt-6 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
-              FARM is Africa&apos;s non-custodial fintech, commerce, and AI ecosystem. Move
+              FARM is Africa&apos;s non-custodial fintech, commerce, and SI ecosystem. Move
               value with <strong className="font-semibold text-white">Lipa na FARM</strong>,
               protect deals with smart escrow, tokenize real-world assets, and automate work
-              with <strong className="font-semibold text-white">Mkulima AI</strong>. Just
+              with <strong className="font-semibold text-white">Mkulima SI</strong>. Just
               create your FARM account — no seed phrases to write down or manage — and stay
               100% non-custodial, holding your money directly where no one, including FARM,
               can access, freeze, or move it.
@@ -236,7 +236,7 @@ export function HeroSection() {
                         <Sparkles className="h-4 w-4" />
                       </div>
                       <div>
-                        <p className="text-xs font-semibold text-white">Mkulima AI Workspace</p>
+                        <p className="text-xs font-semibold text-white">Mkulima SI Workspace</p>
                         <p className="text-[11px] text-slate-400">
                           15 Agents · Voice &amp; Video · 53 Connected Apps
                         </p>
@@ -264,14 +264,14 @@ export function HeroSection() {
                 </div>
               </div>
 
-              {/* Bottom-left floating Mkulima AI chip */}
+              {/* Bottom-left floating Mkulima SI chip */}
               <div className="animate-float-slow glass-card mt-3 flex items-center gap-3 rounded-3xl px-4 py-3 sm:absolute sm:-bottom-12 sm:-left-6 sm:mt-0 sm:max-w-[290px]">
                 <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-emerald-400 to-teal-500 text-[#03120B] shadow-lg shadow-emerald-500/30">
                   <Bot className="h-5 w-5" />
                 </div>
                 <div className="min-w-0">
                   <p className="text-xs font-semibold text-white">
-                    @Mkulima · Continuous AI
+                    @Mkulima · Continuous SI
                   </p>
                   <p className="truncate text-[11px] text-slate-300">
                     Synced Shopify orders &amp; escrow ledger
