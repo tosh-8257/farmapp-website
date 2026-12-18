@@ -1,3 +1,4 @@
+import { FarmLogoMark } from "./BrandMark";
 import { useState } from "react";
 import { ArrowUpRight, Menu, ShieldCheck, X } from "lucide-react";
 
@@ -17,11 +18,7 @@ export function Navbar() {
         <nav className="glass-card flex items-center justify-between rounded-2xl px-4 py-3 sm:px-6">
           <a href="#" className="group flex items-center gap-3">
             <div className="relative flex h-10 w-10 items-center justify-center overflow-hidden rounded-xl border border-emerald-400/25 bg-black shadow-lg shadow-emerald-950/50">
-              <img
-                src="/app_logo.png"
-                alt="FARM Logo"
-                className="h-8 w-8 object-contain transition-transform duration-300 group-hover:scale-110"
-              />
+              <FarmLogoMark className="h-8 w-8 transition-transform duration-300 group-hover:scale-110" />
             </div>
             <div className="flex flex-col">
               <div className="flex items-center gap-2">

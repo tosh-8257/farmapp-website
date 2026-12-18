@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071B14"/>
+      <stop offset="100%" stop-color="#030807"/>
+    </linearGradient>
+    <linearGradient id="loop" x1="14" y1="12" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="55%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bg)"/>
+  <rect x="1" y="1" width="62" height="62" rx="15" stroke="#34D399" stroke-opacity="0.28" stroke-width="2"/>
+  <path d="M24 27V21.5C24 17.3579 27.3579 14 31.5 14H48L44.2 21H31.5C31.2239 21 31 21.2239 31 21.5V27H24Z" fill="url(#loop)"/>
+  <path d="M43 29.5C41.2 31.8 38.4 33.2 35.2 33.2H27C23.6863 33.2 21 35.8863 21 39.2C21 42.5137 23.6863 45.2 27 45.2C30.3137 45.2 33 42.5137 33 39.2V36.8H39.5V39.2C39.5 46.1036 33.9036 51.7 27 51.7C20.0964 51.7 14.5 46.1036 14.5 39.2C14.5 32.2964 20.0964 26.7 27 26.7H35.2C37.6 26.7 39.8 25.8 41.5 24.3L43 29.5Z" fill="url(#loop)"/>
+</svg>

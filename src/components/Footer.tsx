@@ -1,3 +1,4 @@
+import { FarmLogoMark } from "./BrandMark";
 import {
   ArrowUpRight,
   Cpu,
@@ -77,11 +78,7 @@ export function Footer() {
           <div className="sm:col-span-2 lg:col-span-1">
             <div className="flex items-center gap-3">
               <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-emerald-400/25 bg-black">
-                <img
-                  src="/app_logo.png"
-                  alt="FARM Logo"
-                  className="h-7 w-7 object-contain"
-                />
+                <FarmLogoMark className="h-7 w-7" />
               </div>
               <div>
                 <p className="font-display text-lg font-bold text-white">FARM.AFRICA</p>

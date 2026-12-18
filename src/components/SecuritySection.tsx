@@ -1,3 +1,4 @@
+import { QuantumShieldVisual } from "./QuantumShieldVisual";
 import { useState } from "react";
 import {
   AlertTriangle,
@@ -218,6 +219,8 @@ export function SecuritySection() {
             </div>
           </div>
         )}
+
+        <div className="mt-8"><QuantumShieldVisual /></div>
 
         {/* Prominent inline callout bar */}
         <div className="glass-gold mt-8 flex flex-col items-start justify-between gap-4 rounded-3xl p-6 sm:flex-row sm:items-center">

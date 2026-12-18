@@ -1,3 +1,4 @@
+import { FarmCoinGlyph, FarmLogoMark } from "./BrandMark";
 import {
   ArrowUpRight,
   Bot,
@@ -139,11 +140,7 @@ export function HeroSection() {
                 <div className="relative flex items-center justify-between">
                   <div className="flex items-center gap-2.5">
                     <div className="flex h-9 w-9 items-center justify-center rounded-xl border border-emerald-400/30 bg-black">
-                      <img
-                        src="/app_logo.png"
-                        alt="FARM"
-                        className="h-6 w-6 object-contain"
-                      />
+                      <FarmLogoMark className="h-7 w-7" />
                     </div>
                     <div>
                       <p className="font-display text-sm font-bold text-white">FARM Wallet</p>
@@ -166,11 +163,7 @@ export function HeroSection() {
                         Self-Custodial Vault
                       </p>
                       <div className="mt-2 flex items-center gap-2.5">
-                        <img
-                          src="/farm_coin_mark.svg"
-                          alt="FARM Coin"
-                          className="h-6 w-auto brightness-0 invert"
-                        />
+                        <FarmCoinGlyph className="h-7 w-auto" />
                         <span className="font-display text-2xl font-bold tracking-tight text-white">
                           Your Keys Only
                         </span>
